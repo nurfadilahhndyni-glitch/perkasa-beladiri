@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /api/
+Disallow: /uploads/
+Disallow: /data/
+
+Sitemap: https://perkasaclub.id/sitemap.xml

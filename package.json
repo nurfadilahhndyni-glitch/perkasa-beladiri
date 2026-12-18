@@ -1,0 +1,16 @@
+{
+  "name": "satria-martial-arts",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Website SATRIA Martial Arts Club dengan panel superadmin dan backend Node.js tanpa dependensi.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "seed": "node tools/make-seed.js",
+    "test": "node tools/api-test.js",
+    "backup": "node tools/backup.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

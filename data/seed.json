@@ -1,0 +1,1122 @@
+{
+  "profil": {
+    "brandName": "PERKASA",
+    "brandSub": "MARTIAL ARTS CLUB",
+    "tagline": "Tempa tubuh, tajamkan jiwa. Membentuk disiplin dan mental juara sejak 2009.",
+    "heroEyebrow": "BERDIRI SEJAK 2009 · 6 ILMU · 18 LOKASI",
+    "heroTitleMain": "TEMPA TUBUH,",
+    "heroTitleAccent": "TAJAMKAN JIWA.",
+    "heroDesc": "Lebih dari sekadar bela diri. Kami membangun disiplin, kepercayaan diri, dan mental juara — satu tendangan pada satu waktu.",
+    "stats": [
+      {
+        "n": "1.500+",
+        "l": "Member Aktif"
+      },
+      {
+        "n": "86",
+        "l": "Medali & Trofi"
+      },
+      {
+        "n": "6",
+        "l": "Cabang Ilmu"
+      },
+      {
+        "n": "18",
+        "l": "Lokasi Latihan"
+      }
+    ],
+    "address": "Jl. Melati No. 88, Jakarta Selatan",
+    "whatsapp": "0812-3456-7890",
+    "email": "info@perkasaclub.id",
+    "logo": "/logo-perkasa.png"
+  },
+  "cabang": [
+    {
+      "id": "taekwondo",
+      "nama": "Taekwondo",
+      "icon": "i-bolt",
+      "level": "Olimpiade",
+      "kategori": "Striking",
+      "singkat": "Tendangan cepat, teknik kaki akrobatik, dan disiplin khas Korea.",
+      "deskripsi": "Taekwondo adalah bela diri asal Korea yang terkenal dengan tendangan tinggi dan teknik kaki yang dinamis. Di PERKASA kamu dilatih dari dasar (kibon) hingga teknik kompetisi resmi WT dengan sistem sabuk yang jelas.",
+      "unggulan": "Juara Nasional Poomsae 2024",
+      "lokasi": [
+        {
+          "nama": "TK Pusat Kebayoran",
+          "alamat": "Jl. Melati No. 88, Kebayoran Baru, Jakarta Selatan",
+          "keterangan": "Lantai 2, dekat MRT Blok M · parkir tersedia"
+        },
+        {
+          "nama": "TK Tebet",
+          "alamat": "Jl. Tebet Barat Raya No. 34, Tebet, Jakarta Selatan",
+          "keterangan": "Dekat Stasiun Tebet · 10 menit jalan kaki"
+        },
+        {
+          "nama": "TK Kemang",
+          "alamat": "Jl. Kemang Raya No. 12A, Mampang Prapatan, Jakarta Selatan",
+          "keterangan": "Dekat Kemang Village · parkir basement"
+        }
+      ],
+      "jadwal": "Senin – Sabtu · 07.00 & 18.00 WIB",
+      "biaya": "Rp 350.000 / bulan",
+      "umur": "5 – 40 tahun",
+      "pelatih": "Master Andi Wijaya",
+      "sabuk": "Sabuk Hitam Dan 6",
+      "stats": [
+        {
+          "n": "320",
+          "l": "Anggota"
+        },
+        {
+          "n": "24",
+          "l": "Medali"
+        },
+        {
+          "n": "3",
+          "l": "Lokasi"
+        }
+      ],
+      "profil": [
+        "Berdiri sebagai cabang pertama PERKASA sejak 2009.",
+        "Kurikulum resmi World Taekwondo (WT) dan KONI.",
+        "Fasilitas: matras olimpiade, alat pelindung, area sparing.",
+        "Tersedia kelas anak (5–12 tahun), remaja, dan dewasa."
+      ],
+      "prestasi": [
+        {
+          "year": "2024",
+          "title": "Juara Nasional Poomsae",
+          "event": "Kejuaraan Nasional WT Indonesia"
+        },
+        {
+          "year": "2023",
+          "title": "5 Emas & 3 Perunggu",
+          "event": "Open Taekwondo Jakarta"
+        },
+        {
+          "year": "2022",
+          "title": "Best Team Performance",
+          "event": "Liga Taekwondo DKI"
+        }
+      ],
+      "syarat": [
+        "Seragam taekwondo (dobok) — bisa disewa",
+        "Pelindung diri (head guard, body protector)",
+        "Surat keterangan sehat",
+        "Anak di bawah 12 tahun wajib didampingi wali"
+      ],
+      "tags": [
+        "Tendangan",
+        "Poomsae",
+        "Sparing",
+        "Anak & Dewasa"
+      ]
+    },
+    {
+      "id": "muaythai",
+      "nama": "Muay Thai",
+      "icon": "i-fist",
+      "level": "Seni 8 Sendi",
+      "kategori": "Striking",
+      "singkat": "Seni bela diri Thailand yang memakai tinju, tendangan, siku, dan lutut.",
+      "deskripsi": "Muay Thai atau 'seni dari delapan anggota tubuh' melatih seluruh bagian tubuh sebagai senjata. Latihan menekankan kekuatan, ketahanan, dan teknik clinch dengan tetap mengutamakan keselamatan.",
+      "unggulan": "Emas Kelas 67 kg 2024",
+      "lokasi": [
+        {
+          "nama": "MT Casablanca",
+          "alamat": "Jl. Raya Casablanca No. 45, Setiabudi, Jakarta Selatan",
+          "keterangan": "Lantai 1, dekat Kota Kasablanka · akses transportasi umum"
+        },
+        {
+          "nama": "MT Kuningan",
+          "alamat": "Jl. Kuningan Mulya No. 21, Kuningan, Jakarta Selatan",
+          "keterangan": "Dekat Kuningan City · parkir luas"
+        },
+        {
+          "nama": "MT Tebet",
+          "alamat": "Jl. Tebet Timur Raya No. 9, Tebet, Jakarta Selatan",
+          "keterangan": "Dekat Tebet Eco Park · lingkungan tenang"
+        }
+      ],
+      "jadwal": "Senin – Jumat · 06.00, 16.00 & 20.00 WIB",
+      "biaya": "Rp 425.000 / bulan",
+      "umur": "15 – 45 tahun",
+      "pelatih": "Coach Rizky Pratama",
+      "sabuk": "Sertifikasi Pelatih & Atlet Muay Thai",
+      "stats": [
+        {
+          "n": "270",
+          "l": "Anggota"
+        },
+        {
+          "n": "18",
+          "l": "Medali"
+        },
+        {
+          "n": "3",
+          "l": "Lokasi"
+        }
+      ],
+      "profil": [
+        "Kelas dibagi pemula, menengah, dan lanjutan (fight team).",
+        "Fasilitas: ring, heavy bag, speed ball, area clinch.",
+        "Pemanasan dan conditioning di setiap sesi.",
+        "Pertandingan hanya untuk atlet yang lolos evaluasi pelatih."
+      ],
+      "prestasi": [
+        {
+          "year": "2024",
+          "title": "Juara Kelas 67 kg",
+          "event": "Thailand Boxing Championship"
+        },
+        {
+          "year": "2023",
+          "title": "Runner Up Tim",
+          "event": "Jakarta Muay Thai Open"
+        },
+        {
+          "year": "2021",
+          "title": "7 Medali",
+          "event": "Kejuaraan Muay Thai DKI"
+        }
+      ],
+      "syarat": [
+        "Hand wrap & sarung tinju 12–14 oz",
+        "Celana muay thai dan pelindung gigi",
+        "Surat keterangan sehat",
+        "Minimal 15 tahun untuk kelas sparring"
+      ],
+      "tags": [
+        "Siku & Lutut",
+        "Clinch",
+        "Conditioning",
+        "Fight Team"
+      ]
+    },
+    {
+      "id": "karate",
+      "nama": "Karate",
+      "icon": "i-hand",
+      "level": "Shotokan",
+      "kategori": "Striking",
+      "singkat": "Bela diri Jepang yang menggabungkan tangan, kaki, dan latihan katas.",
+      "deskripsi": "Karate mengajarkan pukulan, tendangan, dan form (kata) dengan gerakan presisi. PERKASA mengajarkan aliran Shotokan dengan pendekatan tradisional dan modern agar relevan untuk pertandingan maupun pertahanan diri.",
+      "unggulan": "Juara Kata Junior 2024",
+      "lokasi": [
+        {
+          "nama": "KR Blok M",
+          "alamat": "Jl. Blok M Square No. 5, Kebayoran Baru, Jakarta Selatan",
+          "keterangan": "Dekat MRT Blok M · akses paling mudah"
+        },
+        {
+          "nama": "KR Cipete",
+          "alamat": "Jl. Cipete Raya No. 27, Cipete, Jakarta Selatan",
+          "keterangan": "Dekat MRT Cipete · area residential"
+        },
+        {
+          "nama": "KR Kemang Selatan",
+          "alamat": "Jl. Kemang Selatan VIII No. 3, Mampang Prapatan, Jakarta Selatan",
+          "keterangan": "Lingkungan tenang · parkir jalan"
+        }
+      ],
+      "jadwal": "Selasa – Sabtu · 08.00 & 17.30 WIB",
+      "biaya": "Rp 325.000 / bulan",
+      "umur": "6 – 50 tahun",
+      "pelatih": "Sensei Budi Santoso",
+      "sabuk": "Sabuk Hitam Dan 5",
+      "stats": [
+        {
+          "n": "290",
+          "l": "Anggota"
+        },
+        {
+          "n": "21",
+          "l": "Medali"
+        },
+        {
+          "n": "3",
+          "l": "Lokasi"
+        }
+      ],
+      "profil": [
+        "Kurikulum Shotokan dari sabuk putih hingga hitam.",
+        "Materi: kihon, kata, kumite, dan self-defense.",
+        "Dojo lantai kayu standar dan fasilitas lengkap.",
+        "Kelas keluarga: orang tua dan anak bisa latihan bersama."
+      ],
+      "prestasi": [
+        {
+          "year": "2024",
+          "title": "Juara Kata Junior",
+          "event": "Kejuaraan Karate Shotokan Indonesia"
+        },
+        {
+          "year": "2022",
+          "title": "3 Emas Kumite",
+          "event": "Open Karate Jakarta"
+        },
+        {
+          "year": "2020",
+          "title": "Tim Terbaik",
+          "event": "Festival Bela Diri Nusantara"
+        }
+      ],
+      "syarat": [
+        "Seragam karate (gi) — bisa disewa",
+        "Pelindung tangan & kaki untuk kumite",
+        "Surat keterangan sehat",
+        "Hormat pada sensei & sesama anggota"
+      ],
+      "tags": [
+        "Kata",
+        "Kumite",
+        "Self-Defense",
+        "Keluarga"
+      ]
+    },
+    {
+      "id": "judo",
+      "nama": "Judo",
+      "icon": "i-judo",
+      "level": "Jalan Lembut",
+      "kategori": "Grappling",
+      "singkat": "Bela diri Jepang yang fokus pada bantingan, kuncian, dan keseimbangan.",
+      "deskripsi": "Judo mengajarkan cara memanfaatkan kekuatan lawan untuk keuntungan sendiri. Latihan meliputi teknik lempar (nage-waza), kuncian (katame-waza), dan etika yang dijunjung tinggi di dojo.",
+      "unggulan": "Juara Kelas 60 kg 2023",
+      "lokasi": [
+        {
+          "nama": "JD Tebet",
+          "alamat": "Jl. Tebet Barat Dalam No. 7, Tebet, Jakarta Selatan",
+          "keterangan": "Dekat Tebet Eco Park · 10 menit dari Stasiun Tebet"
+        },
+        {
+          "nama": "JD Kuningan",
+          "alamat": "Jl. Kuningan Barat No. 18, Setiabudi, Jakarta Selatan",
+          "keterangan": "Pusat perkantoran · parkir gedung tersedia"
+        },
+        {
+          "nama": "JD Fatmawati",
+          "alamat": "Jl. Fatmawati Raya No. 45, Cipete, Jakarta Selatan",
+          "keterangan": "Dekat MRT Fatmawati · parkir luas"
+        }
+      ],
+      "jadwal": "Senin, Rabu & Jumat · 16.30 & 19.00 WIB",
+      "biaya": "Rp 375.000 / bulan",
+      "umur": "8 – 45 tahun",
+      "pelatih": "Coach Daniel Kurnia",
+      "sabuk": "Sabuk Hitam Dan 4",
+      "stats": [
+        {
+          "n": "210",
+          "l": "Anggota"
+        },
+        {
+          "n": "14",
+          "l": "Medali"
+        },
+        {
+          "n": "3",
+          "l": "Lokasi"
+        }
+      ],
+      "profil": [
+        "Fokus teknik bantingan dan kuncian dengan tetap aman.",
+        "Matras tatami tebal dan area randori lapang.",
+        "Kelas anak memakai teknik dasar tanpa kontak berlebihan.",
+        "Penekanan kuat pada etika dan saling menghormati."
+      ],
+      "prestasi": [
+        {
+          "year": "2023",
+          "title": "Juara Kelas 60 kg",
+          "event": "Kejuaraan Judo DKI Jakarta"
+        },
+        {
+          "year": "2022",
+          "title": "Perunggu Beregu",
+          "event": "Open Judo Indonesia"
+        },
+        {
+          "year": "2019",
+          "title": "Best Technique Award",
+          "event": "Festival Judo Pemuda"
+        }
+      ],
+      "syarat": [
+        "Seragam judo (judogi) — bisa disewa",
+        "Kuku dipotong pendek untuk keamanan",
+        "Surat keterangan sehat",
+        "Tidak ada keluhan cedera punggung/sendi"
+      ],
+      "tags": [
+        "Bantingan",
+        "Kuncian",
+        "Etika",
+        "Keseimbangan"
+      ]
+    },
+    {
+      "id": "tinju",
+      "nama": "Tinju",
+      "icon": "i-glove",
+      "level": "Sweet Science",
+      "kategori": "Striking",
+      "singkat": "Olahraga tinju yang melatih kecepatan, footwork, dan pukulan presisi.",
+      "deskripsi": "Tinju membutuhkan kombinasi kecepatan, teknik, dan strategi. Latihan dibagi menjadi kelas teknik, conditioning, dan sparring terkontrol sesuai tingkat kemampuan.",
+      "unggulan": "Emas Kelas 57 kg 2024",
+      "lokasi": [
+        {
+          "nama": "BX Kuningan",
+          "alamat": "Jl. Kuningan Barat No. 27, Setiabudi, Jakarta Selatan",
+          "keterangan": "Pusat perkantoran · parkir gedung tersedia"
+        },
+        {
+          "nama": "BX Satrio",
+          "alamat": "Jl. Prof. Dr. Satrio No. 12, Kuningan, Jakarta Selatan",
+          "keterangan": "Dekat pusat bisnis · akses MRT"
+        },
+        {
+          "nama": "BX Mampang",
+          "alamat": "Jl. Mampang Prapatan Raya No. 33, Mampang Prapatan, Jakarta Selatan",
+          "keterangan": "Dekat Kemang · parkir luas"
+        }
+      ],
+      "jadwal": "Senin – Sabtu · 05.30, 17.00 & 19.30 WIB",
+      "biaya": "Rp 400.000 / bulan",
+      "umur": "15 – 50 tahun",
+      "pelatih": "Coach Fajar Ramadhan",
+      "sabuk": "Sertifikasi Pelatih Tinju Nasional",
+      "stats": [
+        {
+          "n": "240",
+          "l": "Anggota"
+        },
+        {
+          "n": "16",
+          "l": "Medali"
+        },
+        {
+          "n": "3",
+          "l": "Lokasi"
+        }
+      ],
+      "profil": [
+        "Pemula fokus pada stance, footwork, dan pukulan dasar.",
+        "Fasilitas: ring, heavy bag, double end bag, speed ball.",
+        "Sparring hanya dengan pengawasan pelatih bersertifikat.",
+        "Program conditioning untuk stamina dan refleks."
+      ],
+      "prestasi": [
+        {
+          "year": "2024",
+          "title": "Emas Kelas 57 kg",
+          "event": "Kejuaraan Tinju Amatir DKI"
+        },
+        {
+          "year": "2023",
+          "title": "Best Boxer Award",
+          "event": "Jakarta Boxing Challenge"
+        },
+        {
+          "year": "2021",
+          "title": "4 Medali",
+          "event": "Open Amatir Nasional"
+        }
+      ],
+      "syarat": [
+        "Sarung tinju & hand wrap",
+        "Pelindung gigi dan headgear untuk sparring",
+        "Surat keterangan sehat",
+        "Minimal usia 15 tahun"
+      ],
+      "tags": [
+        "Footwork",
+        "Sparring",
+        "Stamina",
+        "Conditioning"
+      ]
+    },
+    {
+      "id": "wushu",
+      "nama": "Wushu",
+      "icon": "i-dragon",
+      "level": "Seni Tiongkok",
+      "kategori": "Seni Gerak",
+      "singkat": "Bela diri Tiongkok yang memadukan akrobasi, kung fu, dan senjata tradisional.",
+      "deskripsi": "Wushu modern memadukan gerakan akrobatik, kuda-kuda, dan teknik senjata tradisional menjadi pertunjukan memukau sekaligus pertarungan efektif. Kelas kami melatih taolu (form) dan sanda (tarung).",
+      "unggulan": "Emas Taolu Changquan 2024",
+      "lokasi": [
+        {
+          "nama": "WS Fatmawati",
+          "alamat": "Jl. Fatmawati No. 66, Cipete, Jakarta Selatan",
+          "keterangan": "Lantai 1, dekat MRT Fatmawati · parkir luas"
+        },
+        {
+          "nama": "WS Cipete Utara",
+          "alamat": "Jl. Cipete Utara No. 15, Cipete, Jakarta Selatan",
+          "keterangan": "Area residential · akses dari MRT Cipete"
+        },
+        {
+          "nama": "WS Radio Dalam",
+          "alamat": "Jl. Radio Dalam No. 21, Kebayoran Baru, Jakarta Selatan",
+          "keterangan": "Dekat pusat kuliner · parkir tersedia"
+        }
+      ],
+      "jadwal": "Selasa & Kamis · 16.00 & 18.30, Sabtu · 09.00 WIB",
+      "biaya": "Rp 350.000 / bulan",
+      "umur": "7 – 35 tahun",
+      "pelatih": "Master Li Wei Chen",
+      "sabuk": "Sertifikasi Wushu Internasional",
+      "stats": [
+        {
+          "n": "160",
+          "l": "Anggota"
+        },
+        {
+          "n": "12",
+          "l": "Medali"
+        },
+        {
+          "n": "3",
+          "l": "Lokasi"
+        }
+      ],
+      "profil": [
+        "Materi: taolu tangan kosong, senjata (dao, qiang), dan sanda.",
+        "Fasilitas matras akrobatik dan peralatan senjata aman.",
+        "Pertunjukan tahunan showcasing kemampuan anggota.",
+        "Fleksibilitas dan kekuatan jadi fokus latihan dasar."
+      ],
+      "prestasi": [
+        {
+          "year": "2024",
+          "title": "Emas Taolu Changquan",
+          "event": "Kejuaraan Wushu Indonesia"
+        },
+        {
+          "year": "2023",
+          "title": "Best Performance",
+          "event": "Festival Seni Bela Diri Asia"
+        },
+        {
+          "year": "2022",
+          "title": "3 Medali Sanda",
+          "event": "Open Wushu Jakarta"
+        }
+      ],
+      "syarat": [
+        "Pakaian latihan wushu yang nyaman",
+        "Sepatu wushu (bisa dibeli di dojo)",
+        "Surat keterangan sehat",
+        "Fleksibilitas dasar tidak wajib — dilatih dari nol"
+      ],
+      "tags": [
+        "Taolu",
+        "Sanda",
+        "Akrobasi",
+        "Senjata"
+      ]
+    }
+  ],
+  "program": [
+    {
+      "nama": "PERKASA Kids",
+      "umur": "5 – 12 tahun",
+      "icon": "i-star",
+      "desc": "Membangun dasar gerak, disiplin, dan kepercayaan diri sejak usia dini.",
+      "fitur": [
+        "Gerak dasar",
+        "Permainan motorik",
+        "Disiplin",
+        "Kelas kecil"
+      ]
+    },
+    {
+      "nama": "PERKASA Teens",
+      "umur": "13 – 17 tahun",
+      "icon": "i-bolt",
+      "desc": "Mengasah teknik, fokus, dan karakter melalui latihan yang terstruktur.",
+      "fitur": [
+        "Teknik dasar",
+        "Kondisi fisik",
+        "Character building",
+        "Kelas regu"
+      ]
+    },
+    {
+      "nama": "PERKASA Adult",
+      "umur": "18 tahun ke atas",
+      "icon": "i-users",
+      "desc": "Self-defense dan kebugaran dengan intensitas yang bisa disesuaikan.",
+      "fitur": [
+        "Self-defense",
+        "Kebugaran",
+        "Sparring aman",
+        "Fleksibel"
+      ]
+    },
+    {
+      "nama": "Women Defense",
+      "umur": "16 tahun ke atas",
+      "icon": "i-hand",
+      "desc": "Kelas khusus perempuan dengan fokus pada teknik pertahanan diri praktis.",
+      "fitur": [
+        "Anti-agresi",
+        "Teknik lepas",
+        "Situasi nyata",
+        "Session privat"
+      ]
+    },
+    {
+      "nama": "Fight Team",
+      "umur": "15 – 30 tahun",
+      "icon": "i-award",
+      "desc": "Persiapan kompetisi bagi anggota yang sudah lolos seleksi pelatih.",
+      "fitur": [
+        "Seleksi",
+        "Sparing intensif",
+        "Strategi pertandingan",
+        "Camp latihan"
+      ]
+    },
+    {
+      "nama": "Private Class",
+      "umur": "Semua usia",
+      "icon": "i-clock",
+      "desc": "Latihan satu-on-satu dengan pelatih sesuai tujuan dan jadwalmu.",
+      "fitur": [
+        "1-on-1",
+        "Jadwal fleksibel",
+        "Kurikulum personal",
+        "Semua cabang"
+      ]
+    }
+  ],
+  "pelatih": [
+    {
+      "nama": "Master Andi Wijaya",
+      "role": "Pendiri & Head Coach Taekwondo",
+      "rank": "Sabuk Hitam Dan 6",
+      "exp": "25 tahun",
+      "quote": "Disiplin adalah pondasi yang tidak bisa ditawar."
+    },
+    {
+      "nama": "Coach Rizky Pratama",
+      "role": "Head Coach Muay Thai",
+      "rank": "Sertifikasi Kru Muay Thai",
+      "exp": "14 tahun",
+      "quote": "Ketahanan dibangun satu ronde demi satu ronde."
+    },
+    {
+      "nama": "Sensei Budi Santoso",
+      "role": "Head Coach Karate",
+      "rank": "Sabuk Hitam Dan 5",
+      "exp": "20 tahun",
+      "quote": "Kata yang sempurna lahir dari ribuan pengulangan."
+    },
+    {
+      "nama": "Coach Daniel Kurnia",
+      "role": "Head Coach Judo",
+      "rank": "Sabuk Hitam Dan 4",
+      "exp": "16 tahun",
+      "quote": "Judo mengajarkan menang tanpa harus memaksa."
+    },
+    {
+      "nama": "Coach Fajar Ramadhan",
+      "role": "Head Coach Tinju",
+      "rank": "Pelatih Tinju Nasional",
+      "exp": "12 tahun",
+      "quote": "Footwork yang baik menyelamatkan lebih dari pukulan keras."
+    },
+    {
+      "nama": "Master Li Wei Chen",
+      "role": "Head Coach Wushu",
+      "rank": "Sertifikasi Wushu Internasional",
+      "exp": "18 tahun",
+      "quote": "Gerak indah dan gerak kuat itu satu, bukan dua."
+    }
+  ],
+  "jadwal": [
+    {
+      "hari": "Senin",
+      "jam": "07.00",
+      "cabangId": "taekwondo",
+      "lokasi": "TK Pusat Kebayoran",
+      "level": "Pemula",
+      "pelatih": "Master Andi Wijaya"
+    },
+    {
+      "hari": "Senin",
+      "jam": "16.30",
+      "cabangId": "karate",
+      "lokasi": "KR Blok M",
+      "level": "Anak",
+      "pelatih": "Sensei Budi Santoso"
+    },
+    {
+      "hari": "Senin",
+      "jam": "18.00",
+      "cabangId": "muaythai",
+      "lokasi": "MT Casablanca",
+      "level": "Menengah",
+      "pelatih": "Coach Rizky Pratama"
+    },
+    {
+      "hari": "Senin",
+      "jam": "19.30",
+      "cabangId": "tinju",
+      "lokasi": "BX Satrio",
+      "level": "Dewasa",
+      "pelatih": "Coach Fajar Ramadhan"
+    },
+    {
+      "hari": "Selasa",
+      "jam": "08.00",
+      "cabangId": "wushu",
+      "lokasi": "WS Fatmawati",
+      "level": "Pemula",
+      "pelatih": "Master Li Wei Chen"
+    },
+    {
+      "hari": "Selasa",
+      "jam": "17.00",
+      "cabangId": "judo",
+      "lokasi": "JD Tebet",
+      "level": "Anak",
+      "pelatih": "Coach Daniel Kurnia"
+    },
+    {
+      "hari": "Selasa",
+      "jam": "18.30",
+      "cabangId": "taekwondo",
+      "lokasi": "TK Tebet",
+      "level": "Remaja",
+      "pelatih": "Master Andi Wijaya"
+    },
+    {
+      "hari": "Rabu",
+      "jam": "07.00",
+      "cabangId": "karate",
+      "lokasi": "KR Cipete",
+      "level": "Dewasa",
+      "pelatih": "Sensei Budi Santoso"
+    },
+    {
+      "hari": "Rabu",
+      "jam": "16.30",
+      "cabangId": "muaythai",
+      "lokasi": "MT Kuningan",
+      "level": "Pemula",
+      "pelatih": "Coach Rizky Pratama"
+    },
+    {
+      "hari": "Rabu",
+      "jam": "19.00",
+      "cabangId": "tinju",
+      "lokasi": "BX Kuningan",
+      "level": "Sparring",
+      "pelatih": "Coach Fajar Ramadhan"
+    },
+    {
+      "hari": "Kamis",
+      "jam": "08.00",
+      "cabangId": "judo",
+      "lokasi": "JD Fatmawati",
+      "level": "Pemula",
+      "pelatih": "Coach Daniel Kurnia"
+    },
+    {
+      "hari": "Kamis",
+      "jam": "17.30",
+      "cabangId": "wushu",
+      "lokasi": "WS Cipete Utara",
+      "level": "Menengah",
+      "pelatih": "Master Li Wei Chen"
+    },
+    {
+      "hari": "Kamis",
+      "jam": "18.30",
+      "cabangId": "taekwondo",
+      "lokasi": "TK Kemang",
+      "level": "Dewasa",
+      "pelatih": "Master Andi Wijaya"
+    },
+    {
+      "hari": "Jumat",
+      "jam": "07.00",
+      "cabangId": "muaythai",
+      "lokasi": "MT Casablanca",
+      "level": "Fight Team",
+      "pelatih": "Coach Rizky Pratama"
+    },
+    {
+      "hari": "Jumat",
+      "jam": "16.30",
+      "cabangId": "karate",
+      "lokasi": "KR Kemang Selatan",
+      "level": "Anak",
+      "pelatih": "Sensei Budi Santoso"
+    },
+    {
+      "hari": "Jumat",
+      "jam": "19.00",
+      "cabangId": "judo",
+      "lokasi": "JD Kuningan",
+      "level": "Dewasa",
+      "pelatih": "Coach Daniel Kurnia"
+    },
+    {
+      "hari": "Sabtu",
+      "jam": "09.00",
+      "cabangId": "wushu",
+      "lokasi": "WS Radio Dalam",
+      "level": "Keluarga",
+      "pelatih": "Master Li Wei Chen"
+    },
+    {
+      "hari": "Sabtu",
+      "jam": "10.30",
+      "cabangId": "tinju",
+      "lokasi": "BX Mampang",
+      "level": "Pemula",
+      "pelatih": "Coach Fajar Ramadhan"
+    },
+    {
+      "hari": "Sabtu",
+      "jam": "14.00",
+      "cabangId": "taekwondo",
+      "lokasi": "TK Pusat Kebayoran",
+      "level": "Uji Sabuk",
+      "pelatih": "Master Andi Wijaya"
+    },
+    {
+      "hari": "Sabtu",
+      "jam": "16.00",
+      "cabangId": "muaythai",
+      "lokasi": "MT Tebet",
+      "level": "Pemula",
+      "pelatih": "Coach Rizky Pratama"
+    }
+  ],
+  "testimoni": [
+    {
+      "nama": "Raka Pratama",
+      "peran": "Anggota Taekwondo · 2 tahun",
+      "teks": "Awalnya malu karena tidak bisa tendang tinggi. Sekarang saya bisa poomsae lengkap dan lebih percaya diri di sekolah.",
+      "rating": 5
+    },
+    {
+      "nama": "Dinda Aulia",
+      "peran": "Anggota Women Defense · 1 tahun",
+      "teks": "Kelasnya aman dan nyaman. Pelatih sabar banget, dan saya jadi lebih waspada serta tenang menghadapi situasi.",
+      "rating": 5
+    },
+    {
+      "nama": "Bagas Wicaksono",
+      "peran": "Anggota Muay Thai · 3 tahun",
+      "teks": "Latihannya berat tapi menyenangkan. Staminanya naik drastis, dan saya sudah ikut dua kali pertandingan.",
+      "rating": 5
+    },
+    {
+      "nama": "Ibu Sartono",
+      "peran": "Orang tua anggota Karate",
+      "teks": "Anak saya yang dulu pemalu sekarang berani menyapa dan lebih disiplin di rumah. Terima kasih sensei!",
+      "rating": 5
+    },
+    {
+      "nama": "Fajar Nugroho",
+      "peran": "Anggota Judo · 4 tahun",
+      "teks": "Banyak belajar tentang kontrol dan hormat. Judo di sini tidak cuma soal bantingan, tapi juga karakter.",
+      "rating": 5
+    },
+    {
+      "nama": "Michelle Tan",
+      "peran": "Anggota Wushu · 2 tahun",
+      "teks": "Gerak akrobatiknya menantang tapi pelatihnya Detail banget. Pertunjukan tahunan selalu jadi momen favorit.",
+      "rating": 5
+    }
+  ],
+  "agenda": [
+    {
+      "tgl": "12",
+      "bln": "JAN",
+      "judul": "Uji Sabuk Akbar Taekwondo",
+      "desc": "Ujian kenaikan sabuk untuk semua tingkatan, terbuka untuk umum.",
+      "jenis": "Ujian",
+      "lokasi": "TK Pusat Kebayoran"
+    },
+    {
+      "tgl": "08",
+      "bln": "FEB",
+      "judul": "Open Sparring Muay Thai",
+      "desc": "Sparing santai antar anggota dan klub undangan. Pendaftaran gratis.",
+      "jenis": "Event",
+      "lokasi": "MT Casablanca"
+    },
+    {
+      "tgl": "15",
+      "bln": "MAR",
+      "judul": "Workshop Self-Defense",
+      "desc": "Sesi praktis pertahanan diri untuk perempuan dan remaja.",
+      "jenis": "Workshop",
+      "lokasi": "KR Blok M"
+    },
+    {
+      "tgl": "20",
+      "bln": "APR",
+      "judul": "Pertunjukan Wushu Nusantara",
+      "desc": "Showcase taolu, senjata, dan sanda dari seluruh cabang PERKASA.",
+      "jenis": "Pertunjukan",
+      "lokasi": "WS Fatmawati"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Apakah bisa mencoba kelas sebelum mendaftar?",
+      "a": "Bisa. Setiap calon anggota mendapat satu kelas percobaan gratis. Pilih bela diri dan lokasi pada form pendaftaran, lalu tim kami akan menjadwalkan sesi percobaanmu."
+    },
+    {
+      "q": "Berapa usia minimal untuk bergabung?",
+      "a": "Kami menerima anggota mulai usia 5 tahun untuk kelas anak. Tiap cabang punya rentang usia berbeda; informasi lengkap tersedia di detail cabang."
+    },
+    {
+      "q": "Apakah harus punya perlengkapan sendiri?",
+      "a": "Untuk kelas percobaan, perlengkapan bisa disewa dari dojo. Setelah resmi bergabung, seragam dan alat pelindung dapat dibeli melalui klub dengan harga anggota."
+    },
+    {
+      "q": "Berapa biaya latihan per bulan?",
+      "a": "Biaya berkisar Rp 325.000–Rp 425.000 per bulan tergantung cabang. Detail biaya tiap cabang terlihat pada kartu dan halaman detail."
+    },
+    {
+      "q": "Apakah tersedia kelas untuk dewasa pemula?",
+      "a": "Tentu. Sebagian besar anggota dewasa kami adalah pemula saat pertama kali bergabung. Pelatih akan menyesuaikan materi dengan kemampuanmu."
+    },
+    {
+      "q": "Di mana lokasi latihan PERKASA?",
+      "a": "Kami memiliki 18 lokasi di Jakarta Selatan. Saat memilih bela diri pada form, semua alamat cabang tersebut langsung ditampilkan untuk dipilih."
+    }
+  ],
+  "prestasi": [
+    {
+      "year": "2024",
+      "title": "Juara Umum Kejuaraan Nasional",
+      "desc": "12 medali emas dari 6 cabang yang dipertandingkan.",
+      "foto": "/images/prestasi-2024.png"
+    },
+    {
+      "year": "2023",
+      "title": "Best Club Award",
+      "desc": "Penghargaan klub terbaik kategori pembinaan atlet muda.",
+      "foto": ""
+    },
+    {
+      "year": "2022",
+      "title": "Perunggu ASEAN Games",
+      "desc": "Atlet kami meraih medali perunggu kelas 58 kg.",
+      "foto": ""
+    },
+    {
+      "year": "2021",
+      "title": "86 Medali Terkumpul",
+      "desc": "Total pencapaian sejak klub berdiri tahun 2009.",
+      "foto": ""
+    },
+    {
+      "year": "2018",
+      "title": "Juara Liga Bela Diri Jakarta",
+      "desc": "Dominasi di tiga kategori sekaligus.",
+      "foto": ""
+    },
+    {
+      "year": "2009",
+      "title": "PERKASA Berdiri",
+      "desc": "Awal perjalanan dengan 12 anggota pertama.",
+      "foto": ""
+    }
+  ],
+  "galeri": [
+    {
+      "judul": "Juara Nasional Taekwondo 2024",
+      "keterangan": "Podium medali emas kejuaraan nasional.",
+      "foto": "/images/galeri-1.png",
+      "jenis": "Prestasi"
+    },
+    {
+      "judul": "Aksi Muay Thai di Ring",
+      "keterangan": "Pertandingan antar klub yang penuh semangat.",
+      "foto": "",
+      "jenis": "Prestasi"
+    },
+    {
+      "judul": "Kumite Karate Antar Klub",
+      "keterangan": "Teknik dan strategi dalam pertandingan.",
+      "foto": "",
+      "jenis": "Prestasi"
+    },
+    {
+      "judul": "Latihan Bersama PERKASA",
+      "keterangan": "Suasana latihan harian di dojo.",
+      "foto": "",
+      "jenis": "Pelatihan"
+    },
+    {
+      "judul": "Medali & Trofi Prestasi",
+      "keterangan": "Hasil perjuangan ribuan jam latihan.",
+      "foto": "",
+      "jenis": "Prestasi"
+    },
+    {
+      "judul": "Judo: Lemparan Memukau",
+      "keterangan": "Teknik bantingan dalam kompetisi.",
+      "foto": "",
+      "jenis": "Prestasi"
+    }
+  ],
+  "pengumuman": [
+    {
+      "judul": "Pendaftaran Anggota Periode Januari Dibuka",
+      "isi": "Kuota terbatas untuk setiap cabang. Ikuti kelas percobaan gratis sebelum mendaftar.",
+      "tanggal": "2027-01-05",
+      "kategori": "Pendaftaran"
+    },
+    {
+      "judul": "Uji Sabuk Akbar",
+      "isi": "Ujian kenaikan sabuk dijadwalkan pada 12 Januari 2027 di dojo pusat.",
+      "tanggal": "2026-12-20",
+      "kategori": "Agenda"
+    },
+    {
+      "judul": "Libur Natal & Tahun Baru",
+      "isi": "Latihan diliburkan pada 25 Desember 2026 dan 1 Januari 2027.",
+      "tanggal": "2026-12-15",
+      "kategori": "Informasi"
+    }
+  ],
+  "konsultasi": [],
+  "materi": [
+    {
+      "judul": "Teknik Tendangan Dasar",
+      "deskripsi": "Video demonstrasi tendangan depan dan tendangan samping.",
+      "cabang": "Taekwondo",
+      "jenis": "Video",
+      "tautan": "https://www.youtube.com/watch?v=ysz5S6PUM-U",
+      "file": "",
+      "isi": ""
+    },
+    {
+      "judul": "Dasar Kibon Taekwondo",
+      "deskripsi": "Fondasi sikap dan gerakan untuk pemula.",
+      "cabang": "Taekwondo",
+      "jenis": "Artikel",
+      "tautan": "",
+      "file": "",
+      "isi": "KIBON DASAR\n\nKibon adalah rangkaian dasar yang melatih kuda-kuda, sikap tangan, dan tendangan.\n\n1. Sikap Berdiri\nBerdiri dengan kaki selebar bahu, lutut sedikit ditekuk, dan berat badan seimbang.\n\n2. Kuda-Kuda Depan\nLetakkan satu kaki ke depan, tekuk lutut depan, dan jaga tumit belakang tetap menempel.\n\n3. Tendangan Depan (Ap Chagi)\nAngkat lutut ke depan, luruskan kaki ke sasaran, lalu tarik kembali secepatnya.\n\n4. Pernapasan\nTarik napas saat persiapan, buang napas saat tendangan dilepaskan.\n\nLatih setiap gerakan 20 kali per sisi sebelum lanjut ke teknik berikutnya."
+    },
+    {
+      "judul": "Teknik Pernapasan Muay Thai",
+      "deskripsi": "Mengatur napas saat clinch dan menyerang.",
+      "cabang": "Muay Thai",
+      "jenis": "Artikel",
+      "tautan": "",
+      "file": "",
+      "isi": "PERNAPASAN DALAM MUAY THAI\n\nPernapasan yang baik menjaga stamina dan fokus.\n\n1. Tarik napas melalui hidung saat persiapan.\n2. Buang napas melalui mulut saat pukulan atau tendangan dilepaskan.\n3. Saat clinch, jangan menahan napas tetap longgar dan bertahan.\n\nLatih pernapasan bersama teknik dasar agar menjadi kebiasaan."
+    },
+    {
+      "judul": "Kata Shotokan Pemula",
+      "deskripsi": "Urutan gerakan kata dasar.",
+      "cabang": "Karate",
+      "jenis": "Artikel",
+      "tautan": "",
+      "file": "",
+      "isi": "KATA SHOTOKAN PEMULA\n\nKata melatih presisi, keseimbangan, dan memori otot.\n\n1. Awali dengan sikap zenkutsu dachi.\n2. Lakukan gerakan tangan secara perlahan dan sadar.\n3. Fokus pada perpindahan berat badan.\n4. Akhiri dengan gerakan yang sama mantapnya dengan awal.\n\nUlangi kata minimal lima kali setiap latihan."
+    },
+    {
+      "judul": "Prinsip Keseimbangan Judo",
+      "deskripsi": "Memahami titik berat dan teknik lempar.",
+      "cabang": "Judo",
+      "jenis": "Artikel",
+      "tautan": "",
+      "file": "",
+      "isi": "KESEIMBANGAN DALAM JUDO\n\nJudo memanfaatkan keseimbangan lawan, bukan sekadar kekuatan.\n\n1. Kenali titik berat tubuh sendiri dan lawan.\n2. Gunakan gerak tubuh, bukan tenaga kasar.\n3. Jaga postur tetap rendah dan stabil.\n\nLatihan randori harus dilakukan dengan pengawasan pelatih."
+    },
+    {
+      "judul": "Panduan Latihan Dasar",
+      "deskripsi": "Dokumen PDF berisi panduan pemanasan, teknik, dan keamanan latihan.",
+      "cabang": "Semua",
+      "jenis": "Dokumen",
+      "tautan": "",
+      "file": "/materi/panduan-dasar.pdf",
+      "isi": "Buka dokumen PDF di bawah untuk panduan lengkap.\n\nDokumen ini berisi pemanasan, teknik dasar, disiplin latihan, dan aturan keamanan."
+    }
+  ],
+  "jadwalBayar": [
+    {
+      "nama": "SPP Bulanan",
+      "cabang": "Taekwondo",
+      "nominal": 350000,
+      "tanggal": "Setiap tanggal 1",
+      "keterangan": "Transfer via WhatsApp ke bendahara klub."
+    },
+    {
+      "nama": "SPP Bulanan",
+      "cabang": "Muay Thai",
+      "nominal": 425000,
+      "tanggal": "Setiap tanggal 1",
+      "keterangan": "Transfer via WhatsApp ke bendahara klub."
+    },
+    {
+      "nama": "SPP Bulanan",
+      "cabang": "Karate",
+      "nominal": 325000,
+      "tanggal": "Setiap tanggal 1",
+      "keterangan": "Transfer via WhatsApp ke bendahara klub."
+    },
+    {
+      "nama": "Uji Sabuk",
+      "cabang": "Semua",
+      "nominal": 150000,
+      "tanggal": "Sesuai jadwal ujian",
+      "keterangan": "Biaya administrasi ujian kenaikan sabuk."
+    }
+  ],
+  "pemasukan": [
+    {
+      "tanggal": "2026-12-01",
+      "keterangan": "SPP anggota bulan Desember",
+      "kategori": "SPP",
+      "jumlah": 12500000
+    },
+    {
+      "tanggal": "2026-12-05",
+      "keterangan": "Biaya uji sabuk",
+      "kategori": "Ujian",
+      "jumlah": 1800000
+    },
+    {
+      "tanggal": "2026-12-10",
+      "keterangan": "Kelas privat",
+      "kategori": "Privat",
+      "jumlah": 900000
+    }
+  ],
+  "pengeluaran": [
+    {
+      "tanggal": "2026-12-02",
+      "keterangan": "Perbaikan matras dojo",
+      "kategori": "Fasilitas",
+      "jumlah": 2500000
+    },
+    {
+      "tanggal": "2026-12-08",
+      "keterangan": "Pembelian pelindung latihan",
+      "kategori": "Peralatan",
+      "jumlah": 1800000
+    },
+    {
+      "tanggal": "2026-12-12",
+      "keterangan": "Honor pelatih",
+      "kategori": "Operasional",
+      "jumlah": 6000000
+    }
+  ]
+}
